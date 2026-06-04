@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Persona 3 Reload — La Philosophie du Dark Hour</title>
+  <link rel="stylesheet" href="reset.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="animations.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════ STARFIELD CANVAS ═══════════ -->
+  <canvas id="starfield"></canvas>
+
+  <!-- ═══════════ BOOT SCREEN ═══════════ -->
+  <div id="boot">
+    <div class="boot-eye">
+      <div class="boot-pupil"></div>
+    </div>
+    <div class="boot-mori">MEMENTO MORI</div>
+    <div class="boot-bar-wrap">
+      <div class="boot-bar-fill"></div>
+    </div>
+    <div class="boot-sub">INITIALIZING · DARK HOUR PROTOCOL</div>
+  </div>
+
+  <!-- ═══════════ NAVIGATION ═══════════ -->
+  <nav id="nav">
+    <div class="nav-brand">P E R S O N A &nbsp; 3 &nbsp; R E L O A D</div>
+    <div class="nav-links">
+      <a href="#s-mori">MEMENTO MORI</a>
+      <a href="#s-philo">PHILOSOPHIE</a>
+      <a href="#s-tartarus">TARTARUS</a>
+      <a href="#s-social">SOCIAL LINKS</a>
+      <a href="#s-nyx">NYX</a>
+      <a href="#s-apathy">LES 3 VOIES</a>
+      <a href="#s-conclusion">FIN</a>
+    </div>
+    <div id="nav-time" class="nav-time">00:00</div>
+  </nav>
+
+  <!-- ═══════════ MAIN ═══════════ -->
+  <main id="app">
+
+    <!-- ─── HERO ─── -->
+    <section id="hero">
+      <div class="hero-eye-wrap">
+        <div class="hero-eye">
+          <div class="hero-pupil"></div>
+        </div>
+        <div class="hero-eye-ring hero-eye-ring--1"></div>
+        <div class="hero-eye-ring hero-eye-ring--2"></div>
+      </div>
+      <span class="hero-eyebrow reveal-up">◆ ATLUS · 2024 · GEKKOUKAN HIGH SCHOOL</span>
+      <h1 class="hero-title reveal-up" style="animation-delay:.15s">
+        La Philosophie du<br /><em>Dark Hour</em>
+      </h1>
+      <p class="hero-subtitle reveal-up" style="animation-delay:.3s">MEMENTO MORI · MEMENTO VIVERE</p>
+      <blockquote class="hero-quote reveal-up" style="animation-delay:.45s">
+        <p>"Souviens-toi que tu mourras. Souviens-toi de vivre. Ce n'est pas la mort qui donne la mort — c'est l'oubli de la vie."</p>
+        <cite>◆ PHILOSOPHIE DU JEU · PERSONA 3 RELOAD</cite>
+      </blockquote>
+      <div class="hero-scroll reveal-up" style="animation-delay:.6s">↓ &nbsp; SCROLL &nbsp; ↓</div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ─── S1 MEMENTO MORI / VIVERE ─── -->
+    <section id="s-mori">
+      <div class="container">
+        <header class="sec-header reveal">
+          <span class="sec-label">01 · LES DEUX PILIERS</span>
+          <h2 class="sec-title">Memento Mori &amp;<br /><span>Memento Vivere</span></h2>
+          <p class="sec-desc">Persona 3 Reload repose sur une dualité philosophique radicale — deux phrases latines qui forment le cœur battant du jeu, son horizon moral et son message final.</p>
+        </header>
+
+        <div class="dual-grid reveal">
+          <div class="concept-card concept-card--mori">
+            <span class="concept-number">I</span>
+            <h3 class="concept-latin"><span>Memento</span> Mori</h3>
+            <p class="concept-trans">SOUVIENS-TOI QUE TU MOURRAS</p>
+            <p class="concept-body">
+              Formule latine stoïcienne, adoptée par Marc Aurèle et les moines cisterciens. Dans P3R, elle résonne dès l'ouverture : <strong>le jeu vous annonce que vous allez mourir.</strong> Pas la fin de partie — la vraie mort. Celle du protagoniste.<br /><br />
+              Loin d'être une menace, c'est une <strong>invitation à la lucidité</strong>. En sachant que la fin est inscrite, chaque journée au lycée, chaque relation, chaque combat dans Tartarus prend une résonance profonde. La mort n'est pas un obstacle — elle est la condition même du sens.
+            </p>
+          </div>
+          <div class="concept-card concept-card--vivere">
+            <span class="concept-number">II</span>
+            <h3 class="concept-latin"><span>Memento</span> Vivere</h3>
+            <p class="concept-trans">SOUVIENS-TOI DE VIVRE</p>
+            <p class="concept-body">
+              Le pendant lumineux, souvent oublié. Si le premier nous rappelle l'inévitabilité de la mort, le second nous ordonne de <strong>ne pas gaspiller le temps qui nous reste.</strong><br /><br />
+              Dans P3R, c'est la philosophie de chaque Social Link, de chaque conversation dans le dortoir d'Iwatodai. <strong>Vivre pleinement, aimer profondément, s'attacher</strong> — même en sachant que tout finira. Surtout en le sachant. C'est précisément l'impermanence qui rend les choses précieuses.
+            </p>
+          </div>
+        </div>
+
+        <blockquote class="pull-quote reveal">
+          <p>"Death itself gives life meaning. It's this ending, this impermanence, that forces us to make difficult choices and celebrate who and what we have."</p>
+          <cite>SUPER JUMP MAGAZINE · ANALYSE DE PERSONA 3 RELOAD</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ─── S2 PHILOSOPHES ─── -->
+    <section id="s-philo">
+      <div class="container">
+        <header class="sec-header reveal">
+          <span class="sec-label">02 · LES COURANTS DE PENSÉE</span>
+          <h2 class="sec-title">Les Philosophies<br /><span>Convoquées</span></h2>
+          <p class="sec-desc">P3R ne cite pas les philosophes — il les incarne dans sa mécanique, ses personnages et sa structure narrative.</p>
+        </header>
+        <div class="philo-grid">
+          <div class="philo-card reveal">
+            <div class="philo-icon">⚗️</div>
+            <h3 class="philo-name">Stoïcisme</h3>
+            <p class="philo-cat">MARC AURÈLE · SÉNÈQUE · ÉPICTÈTE</p>
+            <p class="philo-body">Les stoïciens enseignaient d'<strong>accepter ce qu'on ne peut contrôler</strong> — y compris la mort. Dans P3R, les héros ne cherchent pas à échapper à Nyx. Ils choisissent d'agir malgré l'impossibilité apparente. <em>Amor fati</em> — aimer son destin, même s'il est tragique.</p>
+          </div>
+          <div class="philo-card reveal" style="transition-delay:.08s">
+            <div class="philo-icon">👁️</div>
+            <h3 class="philo-name">Existentialisme</h3>
+            <p class="philo-cat">SARTRE · CAMUS · KIERKEGAARD</p>
+            <p class="philo-body"><strong>Ryoji offre l'oubli — le héros refuse.</strong> C'est le refus camusien de la capitulation face à l'absurde. SEES choisit de se battre contre Nyx non pas parce qu'ils peuvent gagner, mais parce que se battre a un sens en soi.</p>
+          </div>
+          <div class="philo-card reveal" style="transition-delay:.16s">
+            <div class="philo-icon">🧠</div>
+            <h3 class="philo-name">Psychologie Jungienne</h3>
+            <p class="philo-cat">CARL GUSTAV JUNG · ARCHÉTYPES</p>
+            <p class="philo-body">Les Personas sont les masques que l'on porte — le <strong>concept jungien de Persona littéralisé.</strong> Les Ombres sont le refoulé, l'inconscient collectif. Chaque arcane correspond à un archétype de la psyché humaine.</p>
+          </div>
+          <div class="philo-card reveal" style="transition-delay:.24s">
+            <div class="philo-icon">☁️</div>
+            <h3 class="philo-name">Bouddhisme</h3>
+            <p class="philo-cat">IMPERMANENCE · ANICCA</p>
+            <p class="philo-body"><strong>Rien ne dure — et c'est pour cela que tout compte.</strong> Le calendrier du jeu traduit cette vision : chaque jour est unique et ne reviendra jamais. La sakura qui tombe n'est belle que parce qu'elle tombe.</p>
+          </div>
+          <div class="philo-card reveal" style="transition-delay:.32s">
+            <div class="philo-icon">🌑</div>
+            <h3 class="philo-name">Philosophie de la Mort</h3>
+            <p class="philo-cat">THANATOLOGIE · HEIDEGGER</p>
+            <p class="philo-body">Heidegger parlait de l'<em>être-vers-la-mort</em> : prendre conscience de sa finitude pour <strong>vivre de façon authentique.</strong> Makoto Yuki incarne cet idéal — il sait qu'il mourra, et c'est pour cela qu'il vit pleinement.</p>
+          </div>
+          <div class="philo-card reveal" style="transition-delay:.40s">
+            <div class="philo-icon">🔗</div>
+            <h3 class="philo-name">Philosophie du Lien</h3>
+            <p class="philo-cat">MARTIN BUBER · JE ET TU</p>
+            <p class="philo-body"><strong>L'Arcane Universe, forgée des liens du protagoniste,</strong> incarne littéralement cette idée : c'est l'amour et l'amitié qui permettent d'emprisonner Nyx, pas la puissance brute.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ─── S3 TARTARUS ─── -->
+    <section id="s-tartarus" class="section-tartarus">
+      <div class="tartarus-img-wrap">
+        <img
+          src="https://www.rpgamer.com/wp-content/uploads/2023/11/P3RE_Tartarus.jpg"
+          alt="Tartarus — Persona 3 Reload"
+          loading="lazy"
+          onerror="this.parentElement.classList.add('no-img')"
+        />
+        <div class="tartarus-gradient"></div>
+      </div>
+      <div class="tartarus-text container">
+        <span class="sec-label">◆ LE PURGATOIRE MODERNE</span>
+        <h2 class="tartarus-title">Tartarus —<br />La <span>Tour de l'Âme</span></h2>
+        <p class="tartarus-para">Dans la mythologie grecque, le Tartare est le gouffre le plus profond des Enfers. Dans P3R, Tartarus n'est pas une prison. C'est un miroir. Sa structure qui "pousse" chaque nuit depuis Gekkoukan High symbolise l'inconscient collectif qui remonte pendant la Dark Hour. <strong>Monter Tartarus, c'est descendre en soi-même.</strong></p>
+      </div>
+    </section>
+
+    <section class="section-darkhour">
+      <div class="container">
+        <div class="two-col reveal">
+          <div>
+            <span class="sec-label">LA DARK HOUR</span>
+            <h3 class="col-title">La 25<sup>ème</sup> Heure</h3>
+            <p class="col-body"><strong>La Dark Hour est l'heure cachée entre minuit et 00:01.</strong> Pendant ces 60 secondes que la plupart des gens ne perçoivent pas, les humains sans Persona se transforment en cercueils, la lune prend une teinte verte et Tartarus surgit. C'est une métaphore de l'inconscient jungien : il y a une dimension de l'existence que la majorité refuse de voir.</p>
+          </div>
+          <div>
+            <span class="sec-label">LES CERCUEILS</span>
+            <h3 class="col-title">L'Apathie Comme Mort</h3>
+            <p class="col-body">Pendant la Dark Hour, les humains ordinaires sont <strong>transformés en cercueils debout</strong> — ils ne meurent pas, mais ils ne vivent pas non plus. C'est l'image la plus puissante du jeu : l'apathie est équivalente à la mort. Le Syndrome d'Apathie qui se répand dans la ville est la représentation du nihilisme, du vide existentiel de ceux qui ont choisi de ne plus ressentir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ─── S4 SOCIAL LINKS ─── -->
+    <section id="s-social">
+      <div class="container">
+        <header class="sec-header reveal">
+          <span class="sec-label">04 · LES ARCANES</span>
+          <h2 class="sec-title">Social Links —<br /><span>Le Sens des Liens</span></h2>
+          <p class="sec-desc">Chaque Social Link est une leçon philosophique incarnée. En s'attachant aux autres — en sachant que ces liens prendront fin — le protagoniste forge l'Arcane Universe.</p>
+        </header>
+        <div class="sl-intro reveal">
+          <p>Chaque arcane des 22 lames du Tarot majeur correspond à une étape du voyage du Fou — le parcours initiatique de l'ignorance à la sagesse. Le protagoniste commence comme le Fou (arcane 0) et, en forgeant des liens, trace le chemin vers l'Univers. <strong>Les liens survivent à ceux qui les ont tissés.</strong></p>
+        </div>
+        <div class="sl-grid">
+          <div class="sl-card reveal">
+            <span class="sl-arcana">ARCANE 0 · LE FOU</span>
+            <h4 class="sl-name">Le Protagoniste</h4>
+            <p class="sl-lesson"><em>L'innocence comme condition du voyage.</em> Celui qui n'a rien à perdre peut tout risquer — et tout donner.</p>
+          </div>
+          <div class="sl-card reveal" style="transition-delay:.06s">
+            <span class="sl-arcana">ARCANE X · LA ROUE</span>
+            <h4 class="sl-name">Akinari Kamiki</h4>
+            <p class="sl-lesson"><em>La leçon la plus profonde du jeu.</em> Un garçon mourant qui écrit des contes. Son existence éphémère a du sens parce qu'elle a touché quelqu'un.</p>
+          </div>
+          <div class="sl-card reveal" style="transition-delay:.12s">
+            <span class="sl-arcana">ARCANE XII · LE PENDU</span>
+            <h4 class="sl-name">Aigis</h4>
+            <p class="sl-lesson"><em>L'humanité comme choix, non comme nature.</em> Une androïde qui apprend ce que signifie vivre — et accepte de protéger la vie au prix de la sienne.</p>
+          </div>
+          <div class="sl-card reveal" style="transition-delay:.18s">
+            <span class="sl-arcana">ARCANE XIII · LA MORT</span>
+            <h4 class="sl-name">Ryoji Mochizuki</h4>
+            <p class="sl-lesson"><em>La Mort comme personnage aimant.</em> L'avatar de Nyx porte un masque humain et souffre de ce qu'il représente. La mort n'est pas cruelle — elle est inévitable.</p>
+          </div>
+          <div class="sl-card reveal" style="transition-delay:.24s">
+            <span class="sl-arcana">ARCANE XIV · TEMPÉRANCE</span>
+            <h4 class="sl-name">Kenji Tomochika</h4>
+            <p class="sl-lesson"><em>L'amour naïf et ses erreurs.</em> La jeunesse comme état philosophique — apprendre par les échecs, grandir par les douleurs.</p>
+          </div>
+          <div class="sl-card reveal" style="transition-delay:.30s">
+            <span class="sl-arcana">ARCANE XXI · L'UNIVERS</span>
+            <h4 class="sl-name">Tous les Liens</h4>
+            <p class="sl-lesson"><em>L'amour collectif comme ultime pouvoir.</em> Seule la somme des liens forgés permet d'emprisonner Nyx. Aucun individu seul ne peut vaincre la mort.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ─── S5 NYX ─── -->
+    <section id="s-nyx">
+      <div class="container">
+        <header class="sec-header reveal">
+          <span class="sec-label">05 · LA DÉESSE DE LA NUIT</span>
+          <h2 class="sec-title">Nyx — La Mort<br /><span>Comme Phénomène</span></h2>
+        </header>
+        <div class="nyx-layout reveal">
+          <div class="nyx-content">
+            <blockquote class="nyx-quote">
+              "Nyx ne tue pas. Elle répond. L'apathie de l'humanité l'a appelée — et elle ne fait que venir."
+            </blockquote>
+            <div class="nyx-body">
+              <p>Dans la mythologie grecque, <strong>Nyx est la déesse primordiale de la nuit</strong>, mère de Thanatos (la Mort douce) et Hypnos (le Sommeil). Dans P3R, elle est la représentation de la <strong>pulsion de mort collective.</strong></p>
+              <p>Ryoji nous révèle la vérité : Nyx ne descend pas par malice. Elle descend parce que <strong>l'humanité la désire inconsciemment.</strong> Le Syndrome d'Apathie, les gens qui perdent la volonté de vivre — c'est l'humanité qui invoque sa propre fin.</p>
+              <p>Le protagoniste ne tue pas Nyx — il <strong>l'emprisonne avec le Grand Sceau,</strong> forgé de ses liens. La mort ne peut être vaincue, seulement repoussée par la force des liens qui nous unissent. On ne triomphe pas de la mort, on lui résiste par amour.</p>
+            </div>
+          </div>
+          <div class="nyx-visual">
+            <svg class="moon-svg" viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <radialGradient id="moonGrad" cx="38%" cy="35%" r="55%">
+                  <stop offset="0%" stop-color="#d4e4ff"/>
+                  <stop offset="50%" stop-color="#c8d8f4"/>
+                  <stop offset="100%" stop-color="#1a3a6b"/>
+                </radialGradient>
+                <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="rgba(74,143,255,0.22)"/>
+                  <stop offset="100%" stop-color="rgba(74,143,255,0)"/>
+                </radialGradient>
+              </defs>
+              <circle cx="140" cy="140" r="120" fill="url(#glowGrad)" class="moon-glow"/>
+              <g class="moon-ring-1">
+                <circle cx="140" cy="140" r="108" fill="none" stroke="rgba(74,143,255,0.1)" stroke-width="1" stroke-dasharray="5 10"/>
+                <circle cx="140" cy="32" r="3" fill="#4a8fff" opacity="0.7"/>
+                <circle cx="248" cy="140" r="2" fill="#6aabff" opacity="0.5"/>
+                <circle cx="140" cy="248" r="3" fill="#4a8fff" opacity="0.6"/>
+                <circle cx="32" cy="140" r="2" fill="#6aabff" opacity="0.4"/>
+              </g>
+              <circle cx="140" cy="140" r="80" fill="url(#moonGrad)"/>
+              <ellipse cx="118" cy="118" rx="24" ry="16" fill="rgba(42,82,152,0.3)" transform="rotate(-20,118,118)"/>
+              <circle cx="158" cy="162" r="11" fill="rgba(42,82,152,0.25)"/>
+              <circle cx="135" cy="155" r="7" fill="rgba(42,82,152,0.2)"/>
+              <ellipse cx="112" cy="108" rx="22" ry="14" fill="rgba(255,255,255,0.1)" transform="rotate(-25,112,108)"/>
+              <circle cx="48" cy="68" r="1.5" fill="rgba(200,216,244,0.7)"/>
+              <circle cx="225" cy="55" r="1" fill="rgba(200,216,244,0.5)"/>
+              <circle cx="240" cy="215" r="1.5" fill="#4a8fff" opacity="0.7"/>
+              <circle cx="35" cy="210" r="1" fill="rgba(200,216,244,0.4)"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ─── S6 APATHY — 3 RÉPONSES ─── -->
+    <section id="s-apathy">
+      <div class="container">
+        <header class="sec-header reveal">
+          <span class="sec-label">06 · LES TROIS RÉPONSES</span>
+          <h2 class="sec-title">Face à la Mort —<br /><span>Trois Postures</span></h2>
+          <p class="sec-desc">P3R propose trois réponses philosophiques à la conscience de la mort, incarnées dans trois factions. Aucune n'est simple, aucune n'est entièrement fausse.</p>
+        </header>
+        <div class="apathy-grid">
+          <div class="ap-card ap-card--sees reveal">
+            <div class="ap-accent"></div>
+            <div class="ap-icon">⚔️</div>
+            <h3 class="ap-name">SEES</h3>
+            <p class="ap-stance">RÉSISTANCE · ENGAGEMENT</p>
+            <p class="ap-body">La réponse existentialiste. Face à l'absurde et à la mort certaine, <strong>on choisit de se battre.</strong> Non pas parce qu'on peut gagner, mais parce que le combat lui-même est porteur de sens. "Il faut imaginer Sisyphe heureux." — Camus</p>
+          </div>
+          <div class="ap-card ap-card--lost reveal" style="transition-delay:.1s">
+            <div class="ap-accent"></div>
+            <div class="ap-icon">👤</div>
+            <h3 class="ap-name">LES LOST</h3>
+            <p class="ap-stance">ABANDON · APATHIE</p>
+            <p class="ap-body">La tentation nihiliste. Sachant que tout finira, <strong>à quoi bon ressentir ?</strong> Les Lost ont choisi l'anesthésie — une mort de l'intérieur avant la mort réelle. L'apathie n'est pas la paix, c'est l'extinction de ce qui fait qu'on est humain.</p>
+          </div>
+          <div class="ap-card ap-card--strega reveal" style="transition-delay:.2s">
+            <div class="ap-accent"></div>
+            <div class="ap-icon">🗡️</div>
+            <h3 class="ap-name">STREGA · TAKAYA</h3>
+            <p class="ap-stance">NIHILISME ACTIF · JOUISSANCE</p>
+            <p class="ap-body">La réponse paradoxale. Takaya, mourant, <strong>embrasse la mort à venir comme libération.</strong> Si tout finit, autant brûler intensément. Une forme perverse de Memento Vivere — vivre sans morale ni amour pour l'autre.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ─── S7 ORPHÉE ─── -->
+    <section id="s-orpheus">
+      <div class="container">
+        <header class="sec-header reveal">
+          <span class="sec-label">07 · LA MYTHOLOGIE</span>
+          <h2 class="sec-title">Orphée, Thanatos<br /><span>&amp; le Messie</span></h2>
+        </header>
+        <div class="orp-layout reveal">
+          <div class="orp-text">
+            <p><strong>Orphée</strong> — le Persona initial du protagoniste — est le musicien mythologique qui descendit aux Enfers pour ramener sa bien-aimée Eurydice. Il faillit, non par manque d'amour, mais parce qu'il se retourna. Dans P3R, le héros porte ce mythe : il descend dans les profondeurs (Tartarus), et s'il refuse l'attachement, s'il reste seul — il échoue.</p>
+            <p>La fusion finale, <strong>Orphée Telos</strong> ("telos" signifie "finalité" en aristotélicien), représente l'achèvement du voyage — non pas la victoire sur la mort, mais la <strong>pleine réalisation du potentiel humain</strong> à travers les liens avec les autres.</p>
+            <p><strong>Thanatos</strong>, le Persona caché, est le dieu grec de la mort douce — frère jumeau du Sommeil. Contrairement à Arès, Thanatos représente <strong>l'acceptation sereine de la fin.</strong> Le fait que le héros le porte en lui signifie qu'il a intégré la mort comme une part de lui-même.</p>
+          </div>
+          <div class="orp-personas">
+            <div class="orp-item">
+              <span class="orp-icon">🎵</span>
+              <div>
+                <div class="orp-pname">Orphée</div>
+                <div class="orp-prole">FEU INITIAL · LE VOYAGE COMMENCE</div>
+              </div>
+            </div>
+            <div class="orp-item">
+              <span class="orp-icon">💀</span>
+              <div>
+                <div class="orp-pname">Thanatos</div>
+                <div class="orp-prole">MORT DOUCE · LA VÉRITÉ CACHÉE</div>
+              </div>
+            </div>
+            <div class="orp-item">
+              <span class="orp-icon">✝️</span>
+              <div>
+                <div class="orp-pname">Messiah</div>
+                <div class="orp-prole">LE SACRIFICE · LE GRAND SCEAU</div>
+              </div>
+            </div>
+            <div class="orp-item">
+              <span class="orp-icon">⭐</span>
+              <div>
+                <div class="orp-pname">Orphée Telos</div>
+                <div class="orp-prole">LA FINALITÉ · L'AMOUR COMME PUISSANCE</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ─── S8 CALENDAR ─── -->
+    <section id="s-calendar">
+      <div class="container">
+        <header class="sec-header reveal">
+          <span class="sec-label">08 · LE TEMPS COMPTE</span>
+          <h2 class="sec-title">Le Calendrier —<br /><span>L'Urgence Philosophique</span></h2>
+          <p class="sec-desc"><strong>Le calendrier affiché en permanence est une décision de game design philosophiquement radicale.</strong> Il ne vous laisse jamais oublier que le temps s'écoule. C'est le Memento Mori rendu mécanique.</p>
+        </header>
+        <div class="cal-grid reveal">
+          <div class="cal-month">
+            <div class="cal-name">Avril</div>
+            <div class="cal-event">ARRIVÉE</div>
+            <p class="cal-desc">Le Fou commence son voyage. Orphée s'éveille.</p>
+          </div>
+          <div class="cal-month">
+            <div class="cal-name">Mai</div>
+            <div class="cal-event">1ère FULL MOON</div>
+            <p class="cal-desc">Première ombre de pleine lune. La menace se concrétise.</p>
+          </div>
+          <div class="cal-month">
+            <div class="cal-name">Juillet</div>
+            <div class="cal-event">RYOJI ARRIVE</div>
+            <p class="cal-desc">L'avatar de Nyx entre dans leur vie sous forme humaine.</p>
+          </div>
+          <div class="cal-month">
+            <div class="cal-name">Août</div>
+            <div class="cal-event">CAMP D'ÉTÉ</div>
+            <p class="cal-desc">Les liens se renforcent. La mort attend.</p>
+          </div>
+          <div class="cal-month">
+            <div class="cal-name">Novembre</div>
+            <div class="cal-event">RYOJI RÉVÉLÉ</div>
+            <p class="cal-desc">La vérité éclate. Le choix se pose : oublier ou affronter.</p>
+          </div>
+          <div class="cal-month">
+            <div class="cal-name">Décembre</div>
+            <div class="cal-event">CHOIX ULTIME</div>
+            <p class="cal-desc">Accepter l'oubli ou se battre jusqu'à la fin.</p>
+          </div>
+          <div class="cal-month">
+            <div class="cal-name">Janvier</div>
+            <div class="cal-event">LA CHUTE</div>
+            <p class="cal-desc">Tartarus atteint son sommet. L'heure finale approche.</p>
+          </div>
+          <div class="cal-month cal-month--final">
+            <div class="cal-name">Mars</div>
+            <div class="cal-event">5 MARS · FIN</div>
+            <p class="cal-desc">Le Grand Sceau. Le sacrifice. Le printemps commence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ─── CONCLUSION ─── -->
+    <section id="s-conclusion">
+      <div class="container conclusion-wrap">
+        <div class="concl-seal reveal">
+          <div class="concl-seal-ring"></div>
+          <div class="concl-seal-core"></div>
+        </div>
+        <h2 class="concl-title reveal">Ce que P3R<br /><span>nous apprend</span></h2>
+        <p class="concl-body reveal">Persona 3 Reload n'est pas un jeu sur la mort. C'est un jeu sur ce que la mort révèle de la vie. En rendant la mortalité inévitable et visible, il nous force à poser la seule question qui compte vraiment : <em>que faire de ce temps ?</em></p>
+        <p class="concl-body reveal" style="transition-delay:.1s">La réponse du jeu est sans équivoque : <strong>s'attacher. Aimer. Se battre pour les autres. Forger des liens.</strong> Non pas malgré l'impermanence — mais grâce à elle. C'est parce que tout finira que tout compte.</p>
+        <p class="concl-final reveal" style="transition-delay:.2s">
+          "La mort donne à la vie sa seule vraie saveur.<br />
+          Memento Mori — Memento Vivere."
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer id="footer">
+    <span>◆ PERSONA 3 RELOAD · ATLUS · 2024 · SITE PHILOSOPHIQUE NON OFFICIEL</span>
+    <span>MEMENTO MORI · MEMENTO VIVERE</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
